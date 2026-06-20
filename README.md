@@ -84,24 +84,24 @@ graph TD
     classDef discarded fill:#4b5563,stroke:#9ca3af,stroke-width:1px,color:#d1d5db,stroke-dasharray: 5 5;
     classDef frequent fill:#10b981,stroke:#34d399,stroke-width:2px,color:#fff;
 
-    subgraph C1 [Candidates C1]
-        I1[{"{Milk}"}]
-        I2[{"{Bread}"}]
-        I3[{"{Butter}"}]
-        I4[{"{Coke}"}]
+    subgraph C1 ["Candidates C1"]
+        I1["{Milk}"]
+        I2["{Bread}"]
+        I3["{Butter}"]
+        I4["{Coke}"]
     end
 
-    subgraph L1 [Frequent L1 (Min Supp: 50%)]
-        F1[{"{Milk} (Supp: 75%)"}]
-        F2[{"{Bread} (Supp: 75%)"}]
-        F3[{"{Butter} (Supp: 50%)"}]
-        D1[{"{Coke} (Supp: 25%)"}]
+    subgraph L1 ["Frequent L1 (Min Supp: 50%)"]
+        F1["{Milk} (Supp: 75%)"]
+        F2["{Bread} (Supp: 75%)"]
+        F3["{Butter} (Supp: 50%)"]
+        D1["{Coke} (Supp: 25%)"]
     end
 
-    subgraph C2 [Candidates C2]
-        J1[{"{Milk, Bread}"}]
-        J2[{"{Milk, Butter}"}]
-        J3[{"{Bread, Butter}"}]
+    subgraph C2 ["Candidates C2"]
+        J1["{Milk, Bread}"]
+        J2["{Milk, Butter}"]
+        J3["{Bread, Butter}"]
     end
 
     I1 --> F1
